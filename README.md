@@ -2,7 +2,11 @@
 
 Working examples of embedding the [audiocutter.online](https://audiocutter.online) audio editor into your own site over the postMessage API.
 
-About embedding: [audiocutter.online/embed/](https://audiocutter.online/embed/) · Documentation: [audiocutter.online/docs/](https://audiocutter.online/docs/)
+**Live demo:** [alex-chuev.github.io/audiocutter-embed](https://alex-chuev.github.io/audiocutter-embed/)
+
+About embedding: [audiocutter.online/embed/](https://audiocutter.online/embed/)
+
+Documentation: [audiocutter.online/docs/](https://audiocutter.online/docs/)
 
 Two integration styles are demonstrated ([live demos](https://alex-chuev.github.io/audiocutter-embed/)):
 
