@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>audiocutter.online — embed demo</title>
+  <meta name="description" content="Demos embedding the audiocutter.online editor via window.open and an inline iframe over the postMessage API.">
+
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="favicon-black.svg" type="image/svg+xml" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="favicon-white.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="oklch(92.3% 0.003 48.717)" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="oklch(26.9% 0 0)" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="css/demo.css">
+  <script src="js/theme.js"></script>
+</head>
+
+<body>
+  <header>
+    <h1>audiocutter.online — embed demo</h1>
+    <p>Two ways to embed the editor at <code>https://audiocutter.online/import/</code>
+      over the postMessage API. Pick one:</p>
+  </header>
+
+  <main>
+    <div class="choices">
+      <a class="choice" href="popup.html">
+        <span class="tag">window.open</span>
+        <h2>Popup ↗</h2>
+        <p>Editing opens the editor in a separate popup window. It closes itself
+          once you save and the player swaps to the edited audio.</p>
+      </a>
+      <a class="choice" href="iframe.html">
+        <span class="tag">iframe</span>
+        <h2>Inline ⤓</h2>
+        <p>Editing opens a compact iframe right below the player, then collapses
+          again once the edited audio comes back.</p>
+      </a>
+    </div>
+  </main>
+</body>
+
+</html>

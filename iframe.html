@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inline iframe embed — audiocutter.online</title>
+  <meta name="description" content="Embedding the audiocutter.online editor in an inline iframe over the postMessage API.">
+
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="favicon-black.svg" type="image/svg+xml" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="favicon-white.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="oklch(92.3% 0.003 48.717)" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="oklch(26.9% 0 0)" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="css/demo.css">
+  <script src="js/theme.js"></script>
+</head>
+
+<body>
+  <header>
+    <p class="nav"><a href="index.html">← demos</a></p>
+    <h1>Inline iframe embed</h1>
+    <p>Edit the track in a <strong>compact iframe</strong> below the player;
+      save and the player swaps to the edited audio.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Track B</h2>
+      <p class="sub">Edit opens a compact iframe below the player.</p>
+      <audio id="audio" controls src="audio/track-b.mp3"></audio>
+      <div class="row">
+        <button id="edit">Edit inline ⤓</button>
+        <span class="status" id="status">Original</span>
+      </div>
+      <div class="frameWrap" id="frameWrap">
+        <iframe id="frame" sandbox="allow-scripts allow-same-origin"
+          title="audiocutter editor"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Protocol: editor posts <code>{source:'audiocutter', type:'ready'}</code> → host replies
+    <code>{type:'session', manifest}</code> (with <code>output.mode:'postmessage'</code>) →
+    editor posts <code>{source:'audiocutter', type:'result', audio:Blob, …}</code>.
+    The editor times out after 30&nbsp;s if no audio arrives.
+  </footer>
+
+  <script src="js/iframe.js"></script>
+</body>
+
+</html>

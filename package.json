@@ -1,0 +1,9 @@
+{
+  "name": "audiocutter.online-embed",
+  "version": "0.0.1",
+  "description": "Demos of embedding the audiocutter.online editor over the postMessage API",
+  "private": true,
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
