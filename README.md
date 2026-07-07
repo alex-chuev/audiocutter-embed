@@ -4,10 +4,10 @@ Working examples of embedding the [audiocutter.online](https://audiocutter.onlin
 
 About embedding: [audiocutter.online/embed/](https://audiocutter.online/embed/) · Documentation: [audiocutter.online/docs/](https://audiocutter.online/docs/)
 
-Two integration styles are demonstrated ([live demos](https://alex-chuev.github.io/audiocutter.online-embed/)):
+Two integration styles are demonstrated ([live demos](https://chuev.com/audiocutter-embed/)):
 
-- **[Popup embed](https://alex-chuev.github.io/audiocutter.online-embed/popup.html)** — `window.open` opens the editor in a separate window; it closes itself after saving and the player swaps to the edited audio.
-- **[Inline iframe embed](https://alex-chuev.github.io/audiocutter.online-embed/iframe.html)** — the editor opens in a compact iframe below the player and collapses again once the edited audio comes back.
+- **[Popup embed](https://chuev.com/audiocutter-embed/popup.html)** — `window.open` opens the editor in a separate window; it closes itself after saving and the player swaps to the edited audio.
+- **[Inline iframe embed](https://chuev.com/audiocutter-embed/iframe.html)** — the editor opens in a compact iframe below the player and collapses again once the edited audio comes back.
 
 ## How it works
 
